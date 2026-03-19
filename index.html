@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二年级学习资料库</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .subjects-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .subject-column {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .file-item {
+            margin: 15px 0;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .file-item a {
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        .file-item a:hover {
+            text-decoration: underline;
+        }
+        .btn {
+            background: #1a73e8;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .media-player {
+            width: 100%;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>二年级第二学期学习资料</h1>
+        <p>最后更新：2026-03-14</p>
+    </div>
+
+    <div class="subjects-container">
+        <!-- 数学 -->
+        <div class="subject-column">
+            <h2>数学</h2>
+            <div class="file-item">
+                <a href="/vol1/1000/Books/二年级第二学期/数学/26北师大二年级下册数学.pdf" target="_blank">
+                    北师大教材
+                </a>
+                <button class="btn" onclick="window.open('/vol1/1000/Books/二年级第二学期/数学/26北师大二年级下册数学.pdf')">打印</button>
+            </div>
+            <div class="file-item">
+                <a href="/vol1/1000/Books/二年级第二学期/数学/二年级下册数学必背笔记课课贴.pdf" target="_blank">
+                    数学笔记
+                </a>
+                <button class="btn" onclick="window.open('/vol1/1000/Books/二年级第二学期/数学/二年级下册数学必背笔记课课贴.pdf')">打印</button>
+            </div>
+        </div>
+
+        <!-- 语文 -->
+        <div class="subject-column">
+            <h2>语文</h2>
+            <div class="file-item">
+                <a href="/vol1/1000/Books/二年级第二学期/语文/26春人教语文2下定稿(1).pdf" target="_blank">
+                    人教版语文
+                </a>
+                <button class="btn" onclick="window.open('/vol1/1000/Books/二年级第二学期/语文/26春人教语文2下定稿(1).pdf')">打印</button>
+            </div>
+        </div>
+
+        <!-- 英语 -->
+        <div class="subject-column">
+            <h2>英语</h2>
+            <div class="file-item">
+                <a href="/vol1/1000/Books/二年级第二学期/英语/攀登英语-神奇的字母组合合集.pdf" target="_blank">
+                    字母组合合集
+                </a>
+                <button class="btn" onclick="window.open('/vol1/1000/Books/二年级第二学期/英语/攀登英语-神奇的字母组合合集.pdf')">打印</button>
+            </div>
+            
+            <h3>字母组合视频</h3>
+            <video class="media-player" controls>
+                <source src="/vol1/1000/Books/二年级第二学期/英语/2神奇的字母组合-视频/1Wait!Wait!Wait!.mp4" type="video/mp4">
+            </video>
+            <div style="text-align: center; margin-top: 5px;">Wait! Wait! Wait!</div>
+        </div>
+    </div>
+
+    <script>
+        // 后续可扩展功能
+        function searchFiles() {
+            // 待实现搜索功能
+            alert('搜索功能开发中...');
+        }
+    </script>
+</body>
+</html>
